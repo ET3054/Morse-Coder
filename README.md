@@ -96,11 +96,11 @@ In der Mitte des Schaltplans ist das Gehirn der STM32F103C8T6, welcher unten lin
 Auf der rechten Seite des Mikrocontrollers sind noch die Ausgänge zu erkennen, wobei ENC1 der Jyostick, U4 das Display und J3 die Verbindung zu einem ST-Link sind. Weiterhin ist dort auch der Summer (`BZ1`) zu finden, welcher durch einen Transistor geschalten wird, da er sonst zu viel Strom für einen einzelnen Pin des Mikrocontrollers ziehen würde. 
  
 <p align="center">
-<img src="Bilder/Schaltplan Rev.2.1.pdf" alt="Schaltplan des PCB für den Morse-Coder" height="400" width="auto">
+<img src="Bilder/Schaltplan_PCB.png" alt="Schaltplan des PCB für den Morse-Coder" height="400" width="auto">
 </p>
 
 <p align="center">
-<img src="Bilder/Anschlussplan.pdf" alt="Anschlussplan für den Joystick und den LCD-Bildschirm" height="400" width="auto">
+<img src="Bilder/Anschlussplan_PCB.png" alt="Anschlussplan für den Joystick und den LCD-Bildschirm" height="400" width="auto">
 </p>
 
 ## PCB-Layout
